@@ -82,4 +82,4 @@ Use the [Olist Brazilian e-commerce dataset](https://www.kaggle.com/datasets/oli
 
 ## Session navigation
 
-[SQL index](../../README.md)
+[SQL index](../../README.md) · [Continue to Python](../../../02-python-data/day-08/README.md)

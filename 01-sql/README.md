@@ -1,6 +1,6 @@
 # SQL learning path
 
-Start with S01 and follow the table in order. The original day folders remain usable. Lettered folders add focused practice between existing days. Session numbers are specific to SQL.
+Start with S01 and follow the table in order. The original day folders remain usable. Lettered folders add focused practice between existing days. Session numbers are specific to SQL. Python retains its original Day 08 entry point.
 
 Run 00-warmup.sql, write your own solution in exercises.sql, check it against reference-solutions.sql and save evidence in notes.md. Use a new connection for each session. Keep temporary-table exercises on the same connection. [Setup and datasets](../docs/setup.md) · [Chinook schema](chinook-schema.md) · [Progress](../PROGRESS.md)
 
@@ -28,7 +28,7 @@ Run 00-warmup.sql, write your own solution in exercises.sql, check it against re
 - S07 focuses on Day 04 E01–E12. Revisit E13–E14 during S08 before moving to Sakila.
 - S09 uses Day 05 modelling, keys and practice setup. Use the plan exercises again in S10 on Employees. The Day 05 practice schema contains persistent objects. Read its setup and cleanup instructions first.
 - S11 covers profiling, controlled changes and automated checks. S12 builds on Day 06 E07–E10 using a synthetic change feed.
-- S13 and S14 use Olist. The original [Chinook capstone](day-07/README.md) remains an additional practice option.
+- S13 and S14 use Olist. The original [Chinook capstone](day-07/README.md) remains an additional practice option. Continue to [Python](../02-python-data/day-08/README.md).
 
 ## Compatibility run
 

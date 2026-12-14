@@ -1,4 +1,8 @@
-# SQL setup
+# Setup
+
+## VS Code and Git
+
+Open **only the data-ai-learning-path folder** as the repository root, not its parent ChatGPT project. Use VS Code for files, notes and version control; execute SQL in Workbench. 
 
 ## Existing MySQL Workbench + Chinook
 
@@ -11,6 +15,32 @@
 Do not reimport Chinook over an existing database. If it is missing, obtain the MySQL script from the [upstream project](https://github.com/lerocha/chinook-database) and inspect its creation/drop statements before importing into a separate practice database.
 
 Day 01 uses basic MySQL syntax. Days 03–04 require MySQL 8.0+ for CTEs and window functions. The Day 05 lab's `CHECK` constraints are enforced from MySQL 8.0.16; `EXPLAIN ANALYZE` is available from 8.0.18. Workbench's version is not the database server's version.
+
+## Later: Colab
+
+Upload `templates/colab-session.ipynb` to Colab, rename it for the session, and save the downloaded notebook into `02-python-data/day-08/` when that work begins. [Colab supports Jupyter notebooks](https://research.google.com/colaboratory/faq.html); its runtime is temporary, so save your work.
+
+The template records package versions and provides empty sections for your work. It contains no completed analysis. Install missing analysis packages in a notebook cell only when needed. Do not run the whole requirements file blindly over a managed runtime.
+
+Keep small, non-sensitive outputs that support conclusions. Remove credentials, personal paths and private data from cells and outputs before committing.
+
+## Optional local Python environment
+
+Not needed for SQL or hosted Colab. From the repository root in PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+If the Python launcher is unavailable, use `python -m venv .venv`. Dependencies are an unpinned starting set, not a tested lockfile. At your first successful Python session, record Python/package versions; add a reviewed, pinned environment file for any finished project.
+
+## Later: Databricks and ML
+
+Use the Spark/Python environment provided by the chosen Databricks runtime. Record its version in session notes. Do not install an unrelated PySpark version into that runtime. Export notebooks as source files or .ipynb into the relevant session folder and document input paths as configurable values.
+
+ML dependencies will be chosen and recorded when an actual ML project begins. No cloud resources, accounts or paid jobs are created by this repository.
+
 
 ## SQL expansion S01–S14
 

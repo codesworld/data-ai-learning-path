@@ -1,0 +1,16 @@
+{
+  "description": "Ten short, invented contract clauses with hand-made feature vectors for the similarity mini project. Written for this repository; no external source.",
+  "features": ["confidentiality", "termination", "payment", "liability", "duration"],
+  "clauses": [
+    {"id": "c01", "title": "Confidentiality", "text": "Each party shall keep the other party's confidential information secret for three years.", "vector": [1.0, 0.0, 0.0, 0.0, 0.3]},
+    {"id": "c02", "title": "Disclosure exceptions", "text": "Information that is already public or required by law to be disclosed is not confidential.", "vector": [0.9, 0.0, 0.0, 0.1, 0.0]},
+    {"id": "c03", "title": "Termination for convenience", "text": "Either party may end this agreement with sixty days' written notice.", "vector": [0.0, 1.0, 0.0, 0.0, 0.4]},
+    {"id": "c04", "title": "Termination for breach", "text": "A party may terminate immediately if the other party materially breaches this agreement.", "vector": [0.0, 0.9, 0.0, 0.4, 0.0]},
+    {"id": "c05", "title": "Payment terms", "text": "Invoices are payable within thirty days of receipt.", "vector": [0.0, 0.0, 1.0, 0.0, 0.2]},
+    {"id": "c06", "title": "Late payment", "text": "Overdue amounts accrue interest at one percent per month.", "vector": [0.0, 0.0, 0.9, 0.3, 0.0]},
+    {"id": "c07", "title": "Limitation of liability", "text": "Neither party is liable for indirect damages, and total liability is capped at the fees paid.", "vector": [0.0, 0.0, 0.2, 1.0, 0.0]},
+    {"id": "c08", "title": "Indemnification", "text": "The supplier shall indemnify the customer against third-party claims arising from the services.", "vector": [0.1, 0.0, 0.0, 0.9, 0.0]},
+    {"id": "c09", "title": "Term and renewal", "text": "This agreement runs for one year and renews automatically unless cancelled.", "vector": [0.0, 0.3, 0.0, 0.0, 1.0]},
+    {"id": "c10", "title": "Return of information", "text": "On termination, each party shall return or destroy the other party's confidential information.", "vector": [0.7, 0.6, 0.0, 0.0, 0.0]}
+  ]
+}

@@ -1,6 +1,8 @@
-# SQL progress template
+# Progress tracker
 
-Copy this tracker into your local practice folder.
+Learning completed: **0 of 32 planned sessions**. Repository setup is prepared; it is not learning completion.
+
+Statuses: **Not started**, **In progress**, **Done**, **Blocked**. Move to Done only after execution, validation and reflection. Expand this table with evidence links as sessions are created.
 
 | Session | Focus | Status | Evidence |
 |---|---|---|---|
@@ -18,6 +20,25 @@ Copy this tracker into your local practice folder.
 | S12 | CDC, replay and SCD2 | Not started | [Learning record](01-sql/day-06b/notes.md) |
 | S13 | Point-in-time ML features | Not started | [Learning record](01-sql/day-06c/notes.md) |
 | S14 | Olist retail capstone | Not started | [Learning record](01-sql/day-07/olist/notes.md) |
+| Day 08 | Python fundamentals, collections, comprehensions, chunking (14 exercises) | Not started | [Prepared lesson](02-python-data/day-08/README.md); exercises not run |
+| Day 09 | Functions, dataclasses, files, exceptions, generators, decorators (12 exercises) | Not started | [Prepared lesson](02-python-data/day-09/README.md); exercises not run |
+| Day 10 | NumPy and math intuition: vectors, cosine, matrix products, softmax, gradient descent (14 exercises) | Not started | [Prepared lesson](02-python-data/day-10/README.md); exercises not run; [similarity mini project](02-python-data/mini-project-similarity/README.md) not started |
+| Day 11 | Pandas I: loading, profiling and cleaning Olist (12 exercises) | Not started | [Prepared lesson](02-python-data/day-11/README.md); exercises not run; no Olist results recorded |
+| Day 12 | Pandas II: joins, fan-out, aggregation, time series on Olist (12 exercises) | Not started | [Prepared lesson](02-python-data/day-12/README.md); exercises not run |
+| Day 13 | Statistics: intervals, bootstrap, permutation tests, effect size, paired comparisons (13 exercises) | Not started | [Prepared lesson](02-python-data/day-13/README.md); exercises not run |
+| Day 14 | Polars | Not started | [Prepared lesson](02-python-data/day-14/README.md) |
+| Day 15 | Comparative analysis project | Not started | [Prepared lesson](02-python-data/day-15/README.md) |
+| Day 16 | Spark fundamentals | Not started | Planned |
+| Day 17 | PySpark transformations | Not started | Planned |
+| Day 18 | Layered pipeline | Not started | Planned |
+| Day 19 | Incremental processing | Not started | Planned |
+| Day 20 | Engineering project | Not started | Planned |
+| Day 21 | ML framing | Not started | Planned |
+| Day 22 | Baseline model | Not started | Planned |
+| Day 23 | Evaluation and interpretation | Not started | Planned |
+| Day 24 | AI application and evaluation | Not started | Planned |
+| Day 25 | Capstone | Not started | Planned |
+
 ## Completion checklist per session
 
 - [ ] Attempted exercises and saved my own work.
