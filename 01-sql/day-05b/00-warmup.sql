@@ -1,0 +1,3 @@
+USE employees;
+SELECT VERSION(),DATABASE();
+SELECT COUNT(*) FROM employees;

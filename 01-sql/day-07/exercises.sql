@@ -1,0 +1,21 @@
+-- Day 07: save capstone SQL here. Read-only against Chinook.
+-- E01: Profile row counts, NULLs, uniqueness, and referential integrity.
+-- TODO
+-- E02: Billing-country revenue question with reconciled invoice totals.
+-- TODO
+-- E03: Customer lifetime spend and invoice frequency at customer grain.
+-- TODO
+-- E04: Genre/track line revenue at invoice-line grain.
+-- TODO
+-- E05: Monthly revenue trend with half-open date boundaries.
+-- TODO
+-- E06: A ranked result with stated tie semantics and deterministic ordering.
+-- TODO
+-- E07: Compare a window result with an independently grouped baseline.
+-- TODO
+-- E08: Advanced interview challenge and a second equivalent approach.
+-- TODO
+-- E09: Key-level and aggregate validation beyond row-count matching.
+-- TODO
+-- E10: Save query evidence for three findings in notes.md.
+-- TODO

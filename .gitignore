@@ -1,0 +1,52 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+.databrickscfg
+# Local data, databases, models and generated exports
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.sql.bak
+*.sql.mwb
+*.mwb
+*.mwb.bak
+dumps/
+exports/
+outputs/
+artifacts/
+models/
+*.pkl
+*.joblib
+*.parquet
+# OS/editor local state
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.log
+
+# Personal SQL sessions, local practice and connection settings
+*.session.sql
+/practice/
+.my.cnf
+.mylogin.cnf
+*.local.sql
+*.local.json

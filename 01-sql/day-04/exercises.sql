@@ -1,0 +1,31 @@
+-- Day 04: solve with MySQL 8.0+ window functions; SELECT only on Chinook.
+-- State partition, order, frame, and output grain for every query.
+-- E01: ROW_NUMBER tracks by UnitPrice within Genre.
+-- TODO
+-- E02: Compare RANK and DENSE_RANK for tracks sharing a price within genre.
+-- TODO
+-- E03: Top three tracks per genre; state how ties are handled.
+-- TODO
+-- E04: Customer invoices with LAG of date and total.
+-- TODO
+-- E05: Customer invoices with LEAD date.
+-- TODO
+-- E06: NTILE(4) over invoices ordered by Total and InvoiceId.
+-- TODO
+-- E07: FIRST_VALUE invoice total per customer.
+-- TODO
+-- E08: Running revenue by billing country and invoice date.
+-- TODO
+-- E09: Three-invoice moving average per customer.
+-- TODO
+-- E10: Demonstrate RANGE peer behavior versus explicit ROWS using derived data.
+-- TODO
+-- E11: LAST_VALUE and NTH_VALUE per customer with explicit full-partition frame.
+-- TODO
+-- E12: PERCENT_RANK and CUME_DIST using a named WINDOW over invoice totals.
+-- TODO
+-- E13: Month-over-month revenue growth including zero-activity calendar months.
+-- TODO
+-- E14: Customer active-month gaps-and-islands and simple cohort retention.
+-- State cohort and retention definitions.
+-- TODO

@@ -1,0 +1,29 @@
+-- Day 05: Chinook queries are read-only. Use practice-setup.sql for lab DDL.
+-- E01: Inspect primary/foreign keys and report the table/key relationships.
+-- TODO
+-- E02: State the grain and primary key of Customer, Invoice, InvoiceLine.
+-- TODO
+-- E03: Explain a normalization/update anomaly using order-line facts.
+-- TODO
+-- E04: Test primary/foreign-key constraints in the isolated lab.
+-- TODO
+-- E05: Compare EXPLAIN for a predicate with and without a lab index.
+-- TODO
+-- E06: Test a composite index's leftmost-prefix behavior.
+-- TODO
+-- E07: Query lab_order_totals view and compare with its definition.
+-- TODO
+-- E08: Call lab_count_orders and compare with a direct SELECT.
+-- TODO
+-- E09: Compare date function filtering with a half-open range.
+-- TODO
+-- E10: If supported, use EXPLAIN ANALYZE and record estimated vs actual rows.
+-- TODO
+-- E11: Explain 1NF, 2NF, and 3NF using the sales-order lab example.
+-- TODO
+-- E12: Sketch a sales star schema; define fact grain, keys, measures, dimensions.
+-- TODO
+-- E13: Identify a covering index for a lab query and inspect EXPLAIN output.
+-- TODO
+-- E14: Compute selectivity for lab predicates and compare with plan choices.
+-- TODO

@@ -1,0 +1,28 @@
+-- Day 06: run 00-warmup.sql first, then these in the same session.
+-- All mutation practice targets temporary InnoDB tables only.
+-- E01: NULL, duplicate business-key, and invalid-value quality checks.
+-- TODO
+-- E02: Find source/target key mismatches in both directions.
+-- TODO
+-- E03: Show that equal source/target row counts can conceal different data.
+-- TODO
+-- E04: Compare amount fields with <=> and reconcile DECIMAL sums.
+-- TODO
+-- E05: UPDATE one keyed row inside a transaction, inspect, then ROLLBACK.
+-- TODO
+-- E06: Preview a DELETE predicate; delete inside a transaction; ROLLBACK.
+-- TODO
+-- E07: UPSERT source rows into target; execute twice and check idempotency.
+-- TODO
+-- E08: Simulate an incremental load with a documented high-water mark.
+-- TODO
+-- E09: Compare keys and values before/after a repeated batch.
+-- TODO
+-- E10: Produce a pass/fail reconciliation report with exception counts.
+-- TODO
+-- E11: Inspect @@transaction_isolation and compare the four InnoDB levels.
+-- Use session/next-transaction settings only; do not change GLOBAL settings.
+-- TODO
+-- E12: In two sessions, contend on one named GET_LOCK; release from owner.
+-- Explain why this is advisory locking, not a temporary-table row lock.
+-- TODO

@@ -1,0 +1,3 @@
+USE Chinook;
+SELECT VERSION(),DATABASE();
+SELECT COUNT(*) FROM InvoiceLine;
